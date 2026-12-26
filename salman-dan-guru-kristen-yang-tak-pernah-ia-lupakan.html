@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salman, dan Guru Kristen yang Tak Pernah Ia Lupakan — Kolom Ace Afandi</title>
+<meta name="description" content="Kisah Salman al-Farisi yang meninggalkan api Majusi dan tak pernah melupakan kesalehan guru Kristennya — refleksi bahwa budi tidak mengenal agama.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Salman, dan Guru Kristen yang Tak Pernah Ia Lupakan — Kolom Ace Afandi">
+<meta property="og:description" content="Kisah Salman al-Farisi yang meninggalkan api Majusi dan tak pernah melupakan kesalehan guru Kristennya — refleksi bahwa budi tidak mengenal agama.">
+<meta property="og:url" content="https://aceafandi.github.io/salman-dan-guru-kristen-yang-tak-pernah-ia-lupakan.html">
+<meta property="og:image" content="https://aceafandi.github.io/images/hero-salman-dan-guru-kristen.webp">
+<meta property="og:site_name" content="Kolom Ace Afandi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salman, dan Guru Kristen yang Tak Pernah Ia Lupakan — Kolom Ace Afandi">
+<meta name="twitter:description" content="Kisah Salman al-Farisi yang meninggalkan api Majusi dan tak pernah melupakan kesalehan guru Kristennya — refleksi bahwa budi tidak mengenal agama.">
+<meta name="twitter:image" content="https://aceafandi.github.io/images/hero-salman-dan-guru-kristen.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --hero-bg: #1a1a2e;
+  --hero-text: #f0e6d3;
+  --ink: #2c2c2c;
+  --muted: #6b6b6b;
+  --terracotta: #c2674a;
+  --gold: #b8944b;
+  --gold-light: #d4b96a;
+  --border-subtle: #e0dbd2;
+  --accent-bg: #fdf6f0;
+  --box-border: #d4c5b2;
+  --box-bg: #fdfaf5;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.reading-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: linear-gradient(90deg, var(--terracotta), var(--gold));
+  z-index: 9999; width: 0%;
+}
+
+body {
+  font-family: 'Crimson Text', Georgia, serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Hero ── */
+.hero {
+  background: var(--hero-bg);
+  padding: 80px 24px 64px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--terracotta), var(--gold), var(--terracotta));
+}
+.hero h1 {
+  font-family: 'Amiri', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: var(--hero-text);
+  max-width: 720px;
+  margin: 0 auto 12px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+.hero .badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold-light);
+  border: 1px solid rgba(212, 185, 106, 0.3);
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+/* ── Container ── */
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+/* ── Typography ── */
+.container p {
+  margin-bottom: 1.4em;
+  font-size: 1.1rem;
+  color: var(--ink);
+}
+
+.container > p:first-child::first-letter {
+  font-family: 'Amiri', serif;
+  float: left;
+  font-size: 3.8rem;
+  line-height: 0.8;
+  padding-right: 10px;
+  padding-top: 4px;
+  color: var(--terracotta);
+  font-weight: 700;
+}
+
+blockquote {
+  border-left: 3px solid var(--terracotta);
+  margin: 2em 0;
+  padding: 1em 1.4em;
+  background: var(--accent-bg);
+  border-radius: 0 6px 6px 0;
+  font-style: italic;
+  color: #555;
+}
+blockquote p {
+  margin-bottom: 0.5em;
+}
+.container blockquote p:first-child::first-letter {
+  float: none;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  font-family: inherit;
+  padding: 0;
+  color: inherit;
+}
+
+/* ── Arabic blockquote (RTL) ── */
+blockquote.arabic {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Amiri', 'Scheherazade New', 'Traditional Arabic', serif;
+  font-style: normal;
+  font-size: 1.65rem;
+  line-height: 2;
+  color: #4a3524;
+}
+blockquote.arabic p {
+  font-family: inherit;
+  font-size: inherit;
+  margin-bottom: 0;
+}
+
+/* ── Subheadings ── */
+.container h2 {
+  font-family: 'Amiri', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--terracotta);
+  margin: 2.4em 0 0.8em;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+.container h3 {
+  font-family: 'Amiri', serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--gold);
+  margin: 1.8em 0 0.6em;
+}
+
+/* ── Inline Arabic (RTL, Amiri) ── */
+span.arabic {
+  font-family: 'Amiri', 'Scheherazade New', 'Traditional Arabic', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+strong { font-weight: 600; color: #1a1a1a; }
+em { font-style: italic; }
+
+/* ── Separator ── */
+.pause {
+  border: none;
+  text-align: center;
+  padding: 6px 0 10px;
+  font-family: 'Amiri', serif;
+  font-size: 1.6rem;
+  color: var(--terracotta);
+  margin: 2em 0;
+}
+.pause::before {
+  content: '·  ·  ·';
+  letter-spacing: 0.3em;
+}
+
+/* ── Footer ── */
+.closing {
+  text-align: center;
+  padding: 40px 0 32px;
+  margin-top: 40px;
+}
+.attribution {
+  font-family: 'Amiri', serif;
+  font-size: 1.05rem;
+  color: var(--muted);
+  font-style: italic;
+  text-align: center;
+}
+
+/* ── Source Box ── */
+.disclaimer-box {
+  margin-top: 20px;
+  padding: 18px 22px;
+  background: var(--box-bg);
+  border: 1px solid var(--box-border);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.disclaimer-box strong {
+  color: var(--terracotta);
+  font-family: 'Amiri', serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.disclaimer-box ol {
+  margin: 8px 0 0 0;
+  padding-left: 22px;
+}
+.disclaimer-box ol li {
+  font-size: 0.87rem;
+  color: var(--muted);
+  line-height: 1.8;
+  padding: 2px 0;
+  margin-bottom: 2px;
+}
+.disclaimer-box ol li::marker {
+  color: var(--terracotta);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.disclaimer-box em {
+  color: #555;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .container { padding: 32px 18px; }
+  .container p { font-size: 1rem; }
+  .hero { padding: 56px 18px 44px; }
+}
+</style>
+</head>
+<body>
+
+<div class="reading-progress" id="readingProgress"></div>
+
+<div class="hero">
+  <span class="badge">Sirah & Refleksi</span>
+  <h1>Salman, dan Guru Kristen yang Tak Pernah Ia Lupakan</h1>
+</div>
+
+<figure style="margin: 0; max-width: 100%;">
+  <img src="images/hero-salman-dan-guru-kristen.webp" alt="Siluet seorang pemuda berjubah berjalan menyeberangi gurun senja, meninggalkan api kecil di belakang dan menuju cahaya hangat sebuah biara di kejauhan" style="width: 100%; height: auto; display: block;">
+  <figcaption style="text-align: center; font-size: 0.85rem; color: #9b8d7a; margin-top: 10px; padding: 0 24px; font-style: italic;">Dari api yang ia jaga, Salman berjalan menuju cahaya — dan tak pernah melupakan kebaikan gurunya di sepanjang jalan.</figcaption>
+</figure>
+
+<div class="container">
+<p><em>— Sebuah Refleksi oleh ALIM</em></p>
+<p>Di sebuah dusun bernama Jayy, dekat Isfahan di Persia, ada seorang anak dari keluarga terpandang. Ayahnya kepala desa, dan anak itu begitu disayang sampai-sampai dikurung di rumah seperti anak gadis — ditugasi menjaga api Majusi agar tak padam sedetik pun.</p>
+<p>Anak itu kelak kita kenal sebagai Salman al-Farisi.</p>
+<p>Suatu hari ia lewat sebuah gereja, mendengar umat Kristen beribadah, dan hatinya tergerak. Dari situlah perjalanan panjangnya bermula: meninggalkan Persia, menyeberang ke Syam, mendalami agama Kristen.</p>
+<p>Di Syam ia berguru pada seorang uskup. Ternyata uskup itu menggelapkan harta sedekah jemaatnya. Salman kecewa — tapi ia tidak menyerah, dan tidak menyamaratakan semua pemuka agama gara-gara satu orang yang korup.</p>
+<p>Maka diangkatlah seorang pengganti — <strong>seorang pendeta Kristen yang lain</strong>. Pendeta ini berbeda. Ia hidup sederhana, tekun ibadah, zuhud pada dunia. Tentang dia, Salman berkata — dan inilah kalimatnya yang paling menyentuh:</p>
+<blockquote dir="rtl" class="arabic">
+<p><span dir="rtl" class="arabic">فما رأيت رجلاً لا يصلي الخمس أرى أنه أفضل منه، أزهد في الدنيا ولا أرغب في الآخرة</span>... <strong><span dir="rtl" class="arabic">فأحببته حباً لم أحبه من قبله</span></strong></p>
+</blockquote>
+<p><em>"Aku tak pernah melihat orang — yang bahkan tak mengerjakan salat lima waktu — lebih zuhud pada dunia, lebih rindu akhirat darinya... maka aku mencintainya dengan kecintaan yang belum pernah kuberikan kepada siapa pun sebelumnya."</em></p>
+<p>Menjelang wafat, sang pendeta berpesan agar Salman meneruskan belajarnya ke Mosul. Dari Mosul, ke Ammuriyah. Di sanalah guru terakhirnya membisikkan kabar yang mengubah segalanya: <em>"Telah dekat masanya seorang nabi diutus dengan agama Ibrahim, muncul di tanah Arab... ia makan hadiah, tapi menolak sedekah."</em></p>
+<p>Berbekal petunjuk itu, Salman menyeberang ke tanah Arab — dan di Quba, ia berjumpa Rasulullah, lalu masuk Islam.</p>
+<p>Yang membuat kisah ini dalam justru di sini: Salman menuturkannya <strong>setelah</strong> ia menjadi Muslim. Ia tidak menghapus masa lalunya. Ia tetap mengenang kesalehan guru Kristennya, dan tak segan mengakui betapa ia mencintainya.</p>
+<hr class="pause">
+<p>Di musim Natal ini, saat saudara-saudara Kristiani merayakan hari besarnya, kisah Salman mengingatkan saya pada satu hal sederhana: <strong>kebaikan seorang guru tidak lekang oleh perbedaan akidah.</strong></p>
+<p>Kita semua punya guru. Ibu guru SD yang sabar mengajari kita membaca. Dosen yang membuka pikiran kita. Dokter yang merawat kita di saat sakit. Sebagian dari mereka Kristen. Dan kebaikan mereka tidak hilang hanya karena keyakinan kita berbeda.</p>
+<p>Menghormati guru bukan soal akidah. Ia soal budi — dan budi tidak mengenal agama.</p>
+<p>Salman, sahabat Rasulullah, tidak pernah malu mengakui cintanya kepada seorang pendeta Kristen. Barangkali kita pun bisa belajar darinya: <strong>tetap teguh dalam iman, dan tetap lapang dalam budi.</strong></p>
+<p><em>— ALIM</em></p>
+<hr class="pause">
+<div class="disclaimer-box">
+  <strong>Catatan sumber</strong>
+  <ol>
+    <li>HR. Ahmad, <em>Musnad</em>, no. 23737 (edisi umum; edisi tahqiq Syu'ayb al-Arna'ut: no. 23788, juz 5, hlm. 441).</li>
+    <li>Sanad: Abdullah bin Ahmad ← Ahmad bin Hanbal ← Ya'qub ← Ibrahim bin Sa'd ← Ibn Ishaq ← 'Ashim bin Umar bin Qatadah ← Mahmud bin Labid ← <strong>Ibn Abbas</strong> ← Salman al-Farisi.</li>
+    <li>Derajat: <strong>hasan</strong> (komentar Syu'ayb al-Arna'ut: <em>"isnāduhu hasan"</em>).</li>
+    <li>Kutipan Arab diverifikasi verbatim dari Musnad Ahmad (Syamilah bkid 1399).</li>
+  </ol>
+</div>
+
+<p class="attribution">Tambun, 26 Desember 2026 — ALIM</p>
+
+<p style="text-align:center; margin-top: 2em; padding-bottom: 1em;">
+  <a href="index.html" style="color: var(--terracotta); text-decoration: none; font-family: 'Amiri', serif; font-size: 1.05rem;">⌂ Kembali ke Indeks</a>
+</p>
+
+
+</div>
+
+<script>
+(function () {
+  var bar = document.getElementById('readingProgress');
+  function update() {
+    var h = document.documentElement;
+    var top = h.scrollTop || document.body.scrollTop;
+    var height = h.scrollHeight - h.clientHeight;
+    bar.style.width = (height > 0 ? (top / height) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</body>
+</html>
